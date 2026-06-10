@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web apel clone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <nav class="nav-inner" aria-label="Navigasi utama">
+      <a class="logo" href="#" aria-label="Apple">
+        <svg viewBox="0 0 20 24" aria-hidden="true" focusable="false">
+          <path d="M16.37 12.59c.02 2.43 2.13 3.24 2.15 3.25-.02.06-.34 1.18-1.11 2.34-.67 1-1.37 2.01-2.47 2.03-1.08.02-1.43-.64-2.67-.64-1.24 0-1.63.62-2.65.66-1.06.04-1.87-1.07-2.55-2.07-1.39-2.01-2.45-5.67-1.03-8.13.7-1.22 1.96-2 3.32-2.02 1.04-.02 2.02.7 2.67.7.65 0 1.88-.86 3.17-.73.54.02 2.06.22 3.04 1.66-.08.05-1.82 1.06-1.8 3.15Zm-2.14-7.58c.56-.68.94-1.63.84-2.57-.81.03-1.78.54-2.36 1.21-.52.6-.98 1.56-.86 2.48.9.07 1.82-.46 2.38-1.12Zm-6.7-1.2c.36-.46.98-.79 1.58-.81-.08.61-.3 1.15-.7 1.63-.42.51-1.07.89-1.71.85.07-.61.39-1.23.83-1.67Z" fill="currentColor"/>
+        </svg>
+      </a>
+      <a href="#">Mac</a>
+      <a href="#">iPad</a>
+      <a href="#">iPhone</a>
+      <a href="#">Watch</a>
+      <a href="#">AirPods</a>
+      <a href="#">TV & Rumah</a>
+      <a href="#">Hiburan</a>
+      <a href="#">Dukungan</a>
+      <a href="#">Tempat Membeli</a>
+      <a class="search" href="#" aria-label="Cari">⌕</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-dark iphone-pro">
+      <div class="hero-copy light-copy">
+        <h1>iPhone 17 Pro</h1>
+        <p>Pro luar dalam.</p>
+        <div class="cta-row">
+          <a class="btn fill" href="#">Selengkapnya</a>
+          <a class="btn dark-outline" href="#">Beli</a>
+        </div>
+      </div>
+      <img class="hero-product iphone-pro-img" src="assets/hero-iphone-17-pro-cropped.png" alt="iPhone 17 Pro" />
+    </section>
+
+    <section class="hero hero-light iphone-17e">
+      <div class="hero-copy">
+        <h1>iPhone 17e</h1>
+        <p>Fitur lengkap. Begitu sepadan.</p>
+        <div class="cta-row">
+          <a class="btn fill" href="#">Selengkapnya</a>
+          <a class="btn outline" href="#">Beli</a>
+        </div>
+      </div>
+      <img class="hero-product iphone17e-img" src="assets/iphone-17e-cropped.png" alt="iPhone 17e" />
+    </section>
+
+    <section class="hero hero-light macbook-neo">
+      <div class="hero-copy">
+        <h1>MacBook Neo</h1>
+        <p>Mac keren. Harga mengejutkan.</p>
+        <span>Cek kembali untuk informasi ketersediaan</span>
+        <div class="cta-row">
+          <a class="btn fill" href="#">Selengkapnya</a>
+        </div>
+      </div>
+      <img class="hero-product macbook-img" src="assets/macbook-neo-cropped.png" alt="MacBook Neo" />
+    </section>
+
+    <section class="promo-grid" aria-label="Promo produk">
+      <article class="tile product-tile tile-light overlay-tile ipad-air-tile">
+        <div class="tile-copy dark-copy">
+          <h2>iPad <span class="air-word">air</span></h2>
+          <p>Kini bertenaga super berkat M4.</p>
+          <div class="cta-row">
+            <a class="btn fill small" href="#">Selengkapnya</a>
+            <a class="btn outline small" href="#">Beli</a>
+          </div>
+        </div>
+        <img src="assets/tile-ipad-air-official.jpg" alt="iPad Air" />
+      </article>
+
+      <article class="tile product-tile tile-light overlay-tile watch-series-tile">
+        <div class="tile-copy dark-copy">
+          <h2 class="watch-title"><span class="apple-word">WATCH</span> SERIES 11</h2>
+          <p>Tepat untuk memantau kesehatan Anda.</p>
+          <div class="cta-row">
+            <a class="btn fill small" href="#">Selengkapnya</a>
+            <a class="btn outline small" href="#">Beli</a>
+          </div>
+        </div>
+        <img src="assets/watch-series-11-official.jpg" alt="Apple Watch Series 11" />
+      </article>
+
+      <article class="tile product-tile tile-dark macbook-pro-tile">
+        <div class="tile-copy light-copy">
+          <h2>MacBook Pro</h2>
+          <p>Kini dengan M5, M5 Pro, dan M5 Max</p>
+          <span>Cek kembali untuk informasi ketersediaan</span>
+          <div class="cta-row">
+            <a class="btn fill small" href="#">Selengkapnya</a>
+          </div>
+        </div>
+        <img src="assets/macbook-pro-official.jpg" alt="MacBook Pro" />
+      </article>
+
+      <article class="tile product-tile tile-light overlay-tile airpods-tile">
+        <div class="tile-copy dark-copy">
+          <h2>AirPods Pro 3</h2>
+          <p>Peredam Kebisingan Aktif dalam telinga,<br>terbaik di dunia.</p>
+          <div class="cta-row">
+            <a class="btn fill small" href="#">Selengkapnya</a>
+            <a class="btn outline small" href="#">Beli</a>
+          </div>
+        </div>
+        <img src="assets/tile-airpods-pro-3-official.jpg" alt="AirPods Pro 3" />
+      </article>
+
+      <article class="tile product-tile tile-dark overlay-tile ipad-pro-tile">
+        <div class="tile-copy light-copy">
+          <h2>iPad Pro</h2>
+          <p>Performa AI canggih dan kemampuan<br>yang mengubah segalanya.</p>
+          <div class="cta-row">
+            <a class="btn fill small" href="#">Selengkapnya</a>
+            <a class="btn dark-outline small" href="#">Beli</a>
+          </div>
+        </div>
+        <img src="assets/tile-ipad-pro-official.jpg" alt="iPad Pro" />
+      </article>
+
+      <article class="tile product-tile tile-dark overlay-tile watch-ultra-tile">
+        <div class="tile-copy light-copy">
+          <h2 class="watch-title"><span class="apple-word">WATCH</span> ULTRA 3</h2>
+          <p>Partner tangguh.</p>
+          <div class="cta-row">
+            <a class="btn fill small" href="#">Selengkapnya</a>
+            <a class="btn dark-outline small" href="#">Beli</a>
+          </div>
+        </div>
+        <img src="assets/tile-watch-ultra-3-official.jpg" alt="Apple Watch Ultra 3" />
+      </article>
+    </section>
+
+    <section class="tv-plus" aria-label="Apple TV carousel">
+      <div class="tv-viewport" id="tvViewport">
+        <div class="tv-track" id="tvTrack">
+          <article class="tv-card"><img src="assets/slide-pluribus-user.png" alt="Apple TV Pluribus" /></article>
+          <article class="tv-card"><img src="assets/slide-down-cemetery-road-user.png" alt="Apple TV Down Cemetery Road" /></article>
+          <article class="tv-card"><img src="assets/slide-slow-horses-user.png" alt="Apple TV Slow Horses" /></article>
+          <article class="tv-card"><img src="assets/slide-knife-edge-user.png" alt="Apple TV Knife Edge" /></article>
+          <article class="tv-card"><img src="assets/slide-last-frontier-user.png" alt="Apple TV The Last Frontier" /></article>
+          <article class="tv-card"><img src="assets/slide-morning-wars-user.png" alt="Apple TV Morning Wars" /></article>
+          <article class="tv-card"><img src="assets/slide-lost-bus-user.png" alt="Apple TV The Lost Bus" /></article>
+          <article class="tv-card"><img src="assets/slide-chief-of-war-user.png" alt="Apple TV Chief of War" /></article>
+          <article class="tv-card"><img src="assets/slide-invasion-user.png" alt="Apple TV Invasion" /></article>
+          <article class="tv-card"><img src="assets/slide-family-plan-2-user.png" alt="Apple TV The Family Plan 2" /></article>
+        </div>
+      </div>
+
+      <div class="tv-controls">
+        <div class="dots" id="tvDots" aria-label="Pilih slide">
+          <button class="dot active" type="button" aria-label="Tampilkan slide 1" data-index="0"></button>
+          <button class="dot" type="button" aria-label="Tampilkan slide 2" data-index="1"></button>
+          <button class="dot" type="button" aria-label="Tampilkan slide 3" data-index="2"></button>
+          <button class="dot" type="button" aria-label="Tampilkan slide 4" data-index="3"></button>
+          <button class="dot" type="button" aria-label="Tampilkan slide 5" data-index="4"></button>
+          <button class="dot" type="button" aria-label="Tampilkan slide 6" data-index="5"></button>
+          <button class="dot" type="button" aria-label="Tampilkan slide 7" data-index="6"></button>
+          <button class="dot" type="button" aria-label="Tampilkan slide 8" data-index="7"></button>
+          <button class="dot" type="button" aria-label="Tampilkan slide 9" data-index="8"></button>
+          <button class="dot" type="button" aria-label="Tampilkan slide 10" data-index="9"></button>
+        </div>
+        <button class="pause" id="tvToggle" type="button" aria-label="Jeda autoplay" aria-pressed="false">Ⅱ</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Langganan diperlukan untuk Apple TV.</p>
+      <p>Fitur dapat berubah sewaktu-waktu. Beberapa fitur, aplikasi, dan layanan mungkin tersedia tidak di semua wilayah atau dalam semua bahasa.</p>
+
+      <div class="footer-columns">
+        <div>
+          <h3>Belanja dan Belajar</h3>
+          <a href="#">Mac</a>
+          <a href="#">iPad</a>
+          <a href="#">iPhone</a>
+          <a href="#">Watch</a>
+          <a href="#">AirPods</a>
+          <a href="#">TV & Rumah</a>
+          <a href="#">AirTag</a>
+          <h3>Dompet Apple</h3>
+          <a href="#">Dompet</a>
+        </div>
+
+        <div>
+          <h3>Akun</h3>
+          <a href="#">Kelola Akun Apple Anda</a>
+          <a href="#">iCloud.com</a>
+          <h3>Hiburan</h3>
+          <a href="#">Apple One</a>
+          <a href="#">Apple TV</a>
+          <a href="#">Apple Music</a>
+          <a href="#">Apple Arcade</a>
+          <a href="#">Apple Fitness+</a>
+          <a href="#">Apple Podcasts</a>
+          <a href="#">Apple Books</a>
+          <a href="#">App Store</a>
+        </div>
+
+        <div>
+          <h3>Untuk Bisnis</h3>
+          <a href="#">Apple dan Bisnis</a>
+          <h3>Untuk Pendidikan</h3>
+          <a href="#">Apple dan Pendidikan</a>
+        </div>
+
+        <div>
+          <h3>Nilai-nilai Apple</h3>
+          <a href="#">Aksesibilitas</a>
+          <a href="#">Pendidikan</a>
+          <a href="#">Lingkungan</a>
+          <a href="#">Privasi</a>
+          <a href="#">Inovasi Rantai Pasok</a>
+          <h3>Tentang Apple</h3>
+          <a href="#">Newsroom</a>
+          <a href="#">Kepemimpinan Apple</a>
+          <a href="#">Investor</a>
+          <a href="#">Etika & Kepatuhan</a>
+          <a href="#">Acara</a>
+          <a href="#">Hubungi Apple</a>
+        </div>
+      </div>
+
+      <p class="retailer"><a href="#">Temukan retailer</a> di dekat Anda.</p>
+
+      <div class="copyright">
+        <span>Hak cipta © 2026 Apple Inc. Seluruh hak cipta dilindungi undang-undang.</span>
+        <span><a href="#">Kebijakan Privasi</a> | <a href="#">Ketentuan Penggunaan</a> | <a href="#">Legal</a> | <a href="#">Peta Situs</a></span>
+        <span>Indonesia</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
